@@ -16,15 +16,15 @@ One asset lifecycle: operate → maintain → supply → serve.
 
 | Project | Stage | Decision it supports | Demo | Code |
 |---|---|---|---|---|
-| **PartsPlanner** | Supply | Spare-parts forecast and stock policy under intermittent demand | [![Live demo](https://img.shields.io/badge/demo-live-B0432A)]([DEMO_URL_P03]) | [![Repo](https://img.shields.io/badge/repo-spare--parts--demand--inventory-2F5D57?logo=github)](https://github.com/[GITHUB_USER]/spare-parts-demand-inventory) |
-| **FieldSignal** | Serve | Which vehicle-component cells quality engineers review first | [![Live demo](https://img.shields.io/badge/demo-live-B0432A)]([DEMO_URL_P01]) | [![Repo](https://img.shields.io/badge/repo-field--defect--early--warning-2F5D57?logo=github)](https://github.com/[GITHUB_USER]/field-defect-early-warning) |
-| **FleetHealth** | Maintain | Which trucks to inspect this week at minimum expected cost | [![Live demo](https://img.shields.io/badge/demo-live-B0432A)]([DEMO_URL_P02]) | [![Repo](https://img.shields.io/badge/repo-truck--component--failure--risk-2F5D57?logo=github)](https://github.com/[GITHUB_USER]/truck-component-failure-risk) |
-| **EnergyLens** | Operate | Who to coach and which vehicles to electrify | [![Live demo](https://img.shields.io/badge/demo-live-B0432A)]([DEMO_URL_P08]) | [![Repo](https://img.shields.io/badge/repo-fleet--energy--efficiency-2F5D57?logo=github)](https://github.com/[GITHUB_USER]/fleet-energy-efficiency) |
+| **PartsPlanner** | Supply | Spare-parts forecast and stock policy under intermittent demand | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)]([DEMO_URL_P03]) | [![Repo](https://img.shields.io/badge/repo-spare--parts--demand--inventory-0E5A5C?logo=github)](https://github.com/[GITHUB_USER]/spare-parts-demand-inventory) |
+| **FieldSignal** | Serve | Which vehicle-component cells quality engineers review first | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)]([DEMO_URL_P01]) | [![Repo](https://img.shields.io/badge/repo-field--defect--early--warning-0E5A5C?logo=github)](https://github.com/[GITHUB_USER]/field-defect-early-warning) |
+| **FleetHealth** | Maintain | Which trucks to inspect this week at minimum expected cost | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)]([DEMO_URL_P02]) | [![Repo](https://img.shields.io/badge/repo-truck--component--failure--risk-0E5A5C?logo=github)](https://github.com/[GITHUB_USER]/truck-component-failure-risk) |
+| **EnergyLens** | Operate | Who to coach and which vehicles to electrify | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)]([DEMO_URL_P08]) | [![Repo](https://img.shields.io/badge/repo-fleet--energy--efficiency-0E5A5C?logo=github)](https://github.com/[GITHUB_USER]/fleet-energy-efficiency) |
 
 ## Toolbox
 
-![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-2F5D57?logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-2F5D57?logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-B0432A?logo=streamlit&logoColor=white)
-![Quarto](https://img.shields.io/badge/Quarto-2F5D57?logo=quarto&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1E2326?logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-0E5A5C?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-0E5A5C?logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-A4521B?logo=streamlit&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-0E5A5C?logo=quarto&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0E4A4C?logo=githubactions&logoColor=white)
