@@ -22,12 +22,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = [
-    ("operate", "EnergyLens"),
-    ("maintain", "FleetHealth"),
-    ("supply", "PartsPlanner"),
-    ("serve", "FieldSignal"),
+    ("operar", "EnergyLens"),
+    ("mantener", "FleetHealth"),
+    ("abastecer", "PartsPlanner"),
+    ("detectar", "FieldSignal"),
 ]
-TAGLINE = "Mechanical engineering + data science so that vehicles and machines stop less"
+TAGLINE = "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos"
 MODES = {
     "light": {
         "bg": "#F2F5F4",

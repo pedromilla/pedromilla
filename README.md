@@ -1,42 +1,42 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Pedro Milla. Mechanical engineering + data science so that vehicles and machines stop less. Operate: EnergyLens, maintain: FleetHealth, supply: PartsPlanner, serve: FieldSignal." src="assets/banner-light.svg" width="100%">
+  <img alt="Pedro Milla. Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos. Operar: EnergyLens, mantener: FleetHealth, abastecer: PartsPlanner, detectar: FieldSignal." src="assets/banner-light.svg" width="100%">
 </picture>
 
-Engineer in Automotive Machinery and Vehicles (INACAP) with a Master's in Data
-Science (Universidad del Desarrollo) and 15 years between automotive after-sales and
-data. I build data products for vehicles, machines and spare parts, and every model is tested
-against an honest baseline.
+Ingeniero en Maquinaria y Vehículos Automotrices (INACAP) y Magíster en Data Science
+(Universidad del Desarrollo), con 15 años entre la postventa automotriz y los datos. Construyo
+productos de datos para vehículos, máquinas y repuestos, y cada modelo se compara contra un
+baseline honesto.
 
-Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer roles.
+Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engineer.
 
-**Portfolio** [English](https://pedromilla.github.io/en/) · [Español](https://pedromilla.github.io/)
-&nbsp;|&nbsp; **CV (PDF)** [English](https://pedromilla.github.io/en/cv/pedro-milla-cv-en.pdf) · [Español](https://pedromilla.github.io/cv/pedro-milla-cv-es.pdf)
+**Portafolio** [Español](https://pedromilla.github.io/) · [English](https://pedromilla.github.io/en/)
+&nbsp;|&nbsp; **CV (PDF)** [Español](https://pedromilla.github.io/cv/pedro-milla-cv-es.pdf) · [English](https://pedromilla.github.io/en/cv/pedro-milla-cv-en.pdf)
 &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/pedromilla/) · [Email](mailto:pedmilla@gmail.com)
 
-## Projects
+## Proyectos
 
-One asset life cycle: operate → maintain → supply → serve. Each project starts from a cost,
-compares a model against an honest, leak-free baseline and ends in a recommended decision, with a
-live demo and a static backup.
+Un ciclo de vida del activo: operar → mantener → abastecer → detectar. Cada proyecto parte de un
+costo, compara un modelo contra un baseline honesto y sin fuga de información, y termina en una
+decisión recomendada, con demo en vivo y respaldo estático.
 
-| Project | Decision it supports | Key result | Links |
+| Proyecto | Decisión que apoya | Resultado clave | Enlaces |
 |---|---|---|---|
-| **EnergyLens**<br>operate | Who to coach and which cars to electrify | Expected trip fuel use within 0.88 L/100 km on later trips, 38% below each car's own average (1.42), separating driving from route, weather and vehicle | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)](https://energylens.streamlit.app/)<br>[![Static backup](https://img.shields.io/badge/backup-static-46595A)](https://pedromilla.github.io/fleet-energy-efficiency/)<br>[![Code](https://img.shields.io/badge/code-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/fleet-energy-efficiency) |
-| **FleetHealth**<br>maintain | Which trucks to inspect before a component fails, at minimum expected cost | Maintenance cost 34.3% below never inspecting on 5,045 unseen trucks (36,867 vs 56,100), on par with the best published result | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)](https://fleethealth.streamlit.app/)<br>[![Static backup](https://img.shields.io/badge/backup-static-46595A)](https://pedromilla.github.io/truck-component-failure-risk/)<br>[![Code](https://img.shields.io/badge/code-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/truck-component-failure-risk) |
-| **PartsPlanner**<br>supply | Spare-parts forecast and stock policy under intermittent demand | Fill rate 88.8% vs 80.1% for the normal safety stock at 7.3% lower total cost, on real out-of-sample demand (2001-01 to 2002-03). | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)](https://partsplanner.streamlit.app/)<br>[![Static backup](https://img.shields.io/badge/backup-static-46595A)](https://pedromilla.github.io/spare-parts-demand-inventory/)<br>[![Code](https://img.shields.io/badge/code-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/spare-parts-demand-inventory) |
-| **FieldSignal**<br>serve | Which vehicle-component cells quality engineers review first | Reviewing 25 combinations a month, 12.8% had a recall within 6 months vs 7.8% for the volume baseline (recalls 2022–2026) | [![Live demo](https://img.shields.io/badge/demo-live-A4521B)](https://fieldsignal.streamlit.app/)<br>[![Static backup](https://img.shields.io/badge/backup-static-46595A)](https://pedromilla.github.io/field-defect-early-warning/)<br>[![Code](https://img.shields.io/badge/code-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/field-defect-early-warning) |
+| **EnergyLens**<br>operar | A quién capacitar y qué autos electrificar | Consumo esperado por viaje con un error de 0,88 L/100 km en viajes posteriores, 38 % menos que el promedio de cada auto (1,42), separando manejo de ruta, clima y vehículo | [![Demo en vivo](https://img.shields.io/badge/demo-en%20vivo-A4521B)](https://energylens.streamlit.app/)<br>[![Respaldo estático](https://img.shields.io/badge/respaldo-est%C3%A1tico-46595A)](https://pedromilla.github.io/fleet-energy-efficiency/)<br>[![Código](https://img.shields.io/badge/c%C3%B3digo-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/fleet-energy-efficiency) |
+| **FleetHealth**<br>mantener | Qué camiones revisar antes de que falle un componente, al menor costo esperado | Costo de mantenimiento 34,3 % menor que no revisar en 5.045 camiones nunca vistos (36.867 frente a 56.100), al nivel del mejor resultado publicado | [![Demo en vivo](https://img.shields.io/badge/demo-en%20vivo-A4521B)](https://fleethealth.streamlit.app/)<br>[![Respaldo estático](https://img.shields.io/badge/respaldo-est%C3%A1tico-46595A)](https://pedromilla.github.io/truck-component-failure-risk/)<br>[![Código](https://img.shields.io/badge/c%C3%B3digo-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/truck-component-failure-risk) |
+| **PartsPlanner**<br>abastecer | Pronóstico de repuestos y política de stock con demanda intermitente | Fill rate 88,8 % frente a 80,1 % del stock de seguridad normal, con un costo total 7,3 % menor, en demanda real fuera de muestra (2001-01 a 2002-03). | [![Demo en vivo](https://img.shields.io/badge/demo-en%20vivo-A4521B)](https://partsplanner.streamlit.app/)<br>[![Respaldo estático](https://img.shields.io/badge/respaldo-est%C3%A1tico-46595A)](https://pedromilla.github.io/spare-parts-demand-inventory/)<br>[![Código](https://img.shields.io/badge/c%C3%B3digo-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/spare-parts-demand-inventory) |
+| **FieldSignal**<br>detectar | Qué combinaciones de marca, modelo, año y sistema revisar primero cada mes | Revisando 25 combinaciones al mes, 12,8 % tuvieron recall en 6 meses frente a 7,8 % del baseline de volumen (recalls 2022–2026) | [![Demo en vivo](https://img.shields.io/badge/demo-en%20vivo-A4521B)](https://fieldsignal.streamlit.app/)<br>[![Respaldo estático](https://img.shields.io/badge/respaldo-est%C3%A1tico-46595A)](https://pedromilla.github.io/field-defect-early-warning/)<br>[![Código](https://img.shields.io/badge/c%C3%B3digo-GitHub-0E5A5C?logo=github)](https://github.com/pedromilla/field-defect-early-warning) |
 
-Every repo reproduces end to end with `make all` (sources and licenses in each
-`data/README.md`) and has CI (ruff, pytest and Streamlit AppTest), data contracts with pandera
-and a model card.
+Cada repo se reproduce de punta a punta con `make all` (fuentes y licencias en cada
+`data/README.md`) y tiene CI (ruff, pytest y Streamlit AppTest), contratos de datos con pandera
+y model card.
 
-## Toolbox
+## Herramientas
 
-Only what these projects use ([where each tool is used](https://pedromilla.github.io/en/tools.html)):
+Solo lo que usan estos proyectos ([dónde se usa cada una](https://pedromilla.github.io/herramientas.html)):
 
-- **Data:** Python, pandas, Polars, pandera, H3
-- **Modeling:** statsforecast, scikit-learn, LightGBM, XGBoost, lifelines, scikit-survival, BERTopic
-- **Apps and reports:** Plotly, Streamlit, stlite, Quarto
-- **Delivery:** pytest, ruff, GitHub Actions, Make
+- **Datos:** Python, pandas, Polars, pandera, H3
+- **Modelado:** statsforecast, scikit-learn, LightGBM, XGBoost, lifelines, scikit-survival, BERTopic
+- **Apps e informes:** Plotly, Streamlit, stlite, Quarto
+- **Entrega:** pytest, ruff, GitHub Actions, Make
