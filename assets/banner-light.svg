@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
-  <title id="t">[NOMBRE_APELLIDO]: mechanical engineering + data science so vehicles and machines stop less</title>
+  <title id="t">Pedro Milla: mechanical engineering + data science so vehicles and machines stop less</title>
   <rect width="1200" height="300" fill="#0E4A4C"/>
   <rect x="64" y="72" width="12" height="156" fill="#F2A46B"/>
-  <text x="104" y="140" font-family="Fira Sans Extra Condensed, Roboto Condensed, Arial Narrow, sans-serif" font-size="64" font-weight="700" fill="#F2F5F4">[NOMBRE_APELLIDO]</text>
+  <text x="104" y="140" font-family="Fira Sans Extra Condensed, Roboto Condensed, Arial Narrow, sans-serif" font-size="64" font-weight="700" fill="#F2F5F4">Pedro Milla</text>
   <text x="104" y="200" font-family="Fira Sans Extra Condensed, Roboto Condensed, Arial Narrow, sans-serif" font-size="26" font-weight="400" fill="#F2A46B">Mechanical engineering + data science so vehicles and machines stop less</text>
 </svg>
