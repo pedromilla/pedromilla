@@ -9,7 +9,7 @@ Science (Universidad del Desarrollo) and 15 years between automotive after-sales
 data. I build data products for vehicles, machines and spare parts, and every model is tested
 against an honest baseline.
 
-Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer roles in Santiago, Chile.
+Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer roles.
 
 **Portfolio** [English](https://pedromilla.github.io/en/) · [Español](https://pedromilla.github.io/)
 &nbsp;|&nbsp; **CV (PDF)** [English](https://pedromilla.github.io/en/cv/pedro-milla-cv-en.pdf) · [Español](https://pedromilla.github.io/cv/pedro-milla-cv-es.pdf)
