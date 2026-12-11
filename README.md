@@ -8,7 +8,7 @@
 for automotive, heavy machinery and spare parts: forecasting, survival analysis, NLP and
 decisions under uncertainty. Every project beats an honest baseline, or says it doesn't.
 
-[Portfolio (ES · EN)](https://pedromilla.github.io) · [LinkedIn](https://www.linkedin.com/in/pedromilla/) · [Email](mailto:pedmilla@gmail.com) · [CV]([URL_CV_PDF])
+[Portfolio (ES · EN)](https://pedromilla.github.io) · [LinkedIn](https://www.linkedin.com/in/pedromilla/) · [Email](mailto:pedmilla@gmail.com) · [CV](https://pedromilla.github.io/cv/pedro-milla-cv-es.pdf)
 
 ## Projects
 
