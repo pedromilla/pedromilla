@@ -18,7 +18,7 @@ Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engineer.
 ## Proyectos
 
 Un ciclo de vida del activo: operar → mantener → abastecer → detectar. Cada proyecto parte de un
-costo, compara un modelo contra un baseline honesto y sin fuga de información, y termina en una
+dolor, compara un modelo contra un baseline honesto y sin fuga de información, y termina en una
 decisión recomendada, con demo en vivo y respaldo estático.
 
 | Proyecto | Decisión que apoya | Resultado clave | Enlaces |
